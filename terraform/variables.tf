@@ -13,7 +13,7 @@ variable "domain_name" {
 variable "github_repo" {
   description = "GitHub repo (owner/name) allowed to deploy via OIDC."
   type        = string
-  default     = "maxyana84-lab/maxshefter-lab-site"
+  default     = "Maxim-Shefter/maxshefter-lab-site"
 }
 
 variable "create_github_oidc_provider" {

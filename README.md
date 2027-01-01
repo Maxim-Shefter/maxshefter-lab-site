@@ -1,5 +1,7 @@
 # maxshefter-lab.online
 
+> **Status:** the live site has since moved to GitHub Pages; its source is in [website](https://github.com/Maxim-Shefter/website). This repository keeps the original AWS version.
+
 Personal portfolio site of **Maxim Shefter**, DevOps & Cloud Engineer.  
 The site itself is simple. The interesting part is how it's built and shipped: **100% Terraform, deployed by GitHub Actions over OIDC, with no stored AWS keys.**
 
