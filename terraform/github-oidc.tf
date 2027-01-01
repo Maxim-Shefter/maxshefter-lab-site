@@ -33,7 +33,7 @@ data "aws_iam_policy_document" "github_assume" {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
       values = [
-        "repo:maxyana84-lab@269995205/maxshefter-lab-site@1474256576:*",
+        "repo:Maxim-Shefter@269995205/maxshefter-lab-site@1474256576:*",
         "repo:${var.github_repo}:*",
       ]
     }
